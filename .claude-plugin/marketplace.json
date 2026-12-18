@@ -1,0 +1,11 @@
+{
+  "name": "xcyrusssss-mods",
+  "owner": { "name": "XCyrusssss" },
+  "plugins": [
+    {
+      "name": "usage-cat",
+      "source": "./usage-cat",
+      "description": "A small orange tabby with two swords on its back walks across a band above the prompt as your weekly Claude usage rises."
+    }
+  ]
+}
