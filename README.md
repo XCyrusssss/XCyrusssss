@@ -1,6 +1,8 @@
 ### Hi, I'm XCyrusssss 👋
 
-[LinkedIn](https://www.linkedin.com/in/cyrusssss/) · [Enma Studio on Instagram](https://www.instagram.com/enmastudio.in/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-cyrusssss-0A66C2?style=flat-square)](https://www.linkedin.com/in/cyrusssss/) [![Instagram](https://img.shields.io/badge/Instagram-enmastudio.in-E4405F?style=flat-square)](https://www.instagram.com/enmastudio.in/)
+
+I run **[Enma Studio](https://www.instagram.com/enmastudio.in/)**, where we design and build websites and apps for clients.
 
 <p align="center"><img src="usage-cat/assets/usage-cat.gif" width="640" alt="A small orange tabby walking along a usage line past a flag"></p>
 
